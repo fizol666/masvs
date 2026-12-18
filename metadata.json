@@ -1,0 +1,6 @@
+{
+  "name": "MASVS Security Explorer",
+  "description": "OWASP Mobile Application Security Verification Standard explorer, assessment checklist, and AI security advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
